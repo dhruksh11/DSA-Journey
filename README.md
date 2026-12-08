@@ -21,4 +21,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/dhruksh11/DSA-Journey/tree/master/0747-largest-number-at-least-twice-of-others) |
+## Two Pointers
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/dhruksh11/DSA-Journey/tree/master/0344-reverse-string) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/dhruksh11/DSA-Journey/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
