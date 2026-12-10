@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/dhruksh11/DSA-Journey/tree/master/0242-valid-anagram) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/dhruksh11/DSA-Journey/tree/master/0747-largest-number-at-least-twice-of-others) |
 ## Two Pointers
 |  |
@@ -28,11 +29,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/dhruksh11/DSA-Journey/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/dhruksh11/DSA-Journey/tree/master/0344-reverse-string) |
 | [0771-jewels-and-stones](https://github.com/dhruksh11/DSA-Journey/tree/master/0771-jewels-and-stones) |
 | [1678-goal-parser-interpretation](https://github.com/dhruksh11/DSA-Journey/tree/master/1678-goal-parser-interpretation) |
 ## Hash Table
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/dhruksh11/DSA-Journey/tree/master/0242-valid-anagram) |
 | [0771-jewels-and-stones](https://github.com/dhruksh11/DSA-Journey/tree/master/0771-jewels-and-stones) |
 <!---LeetCode Topics End-->
