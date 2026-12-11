@@ -1,0 +1,20 @@
+/**
+ * @param {string} s
+ * @param {string} t
+ * @return {character}
+ */
+var findTheDifference = function (s, t) {
+    const MAP = {}
+    for (const char of s) {
+        MAP[char] = MAP[char] ? MAP[char] + 1 : 1;
+    }
+    for (const char of t) {
+        if (MAP[char]) {
+            MAP[char] -= 1;
+        }
+        else {
+            return char
+        }
+    }
+
+};
