@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0485-max-consecutive-ones](https://github.com/dhruksh11/DSA-Journey/tree/master/0485-max-consecutive-ones) |
 | [0724-find-pivot-index](https://github.com/dhruksh11/DSA-Journey/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/dhruksh11/DSA-Journey/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [1672-richest-customer-wealth](https://github.com/dhruksh11/DSA-Journey/tree/master/1672-richest-customer-wealth) |
