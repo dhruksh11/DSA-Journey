@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/dhruksh11/DSA-Journey/tree/master/0016-3sum-closest) |
 | [0485-max-consecutive-ones](https://github.com/dhruksh11/DSA-Journey/tree/master/0485-max-consecutive-ones) |
 | [0724-find-pivot-index](https://github.com/dhruksh11/DSA-Journey/tree/master/0724-find-pivot-index) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/dhruksh11/DSA-Journey/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -21,12 +22,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/dhruksh11/DSA-Journey/tree/master/0016-3sum-closest) |
 | [0242-valid-anagram](https://github.com/dhruksh11/DSA-Journey/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/dhruksh11/DSA-Journey/tree/master/0389-find-the-difference) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/dhruksh11/DSA-Journey/tree/master/0747-largest-number-at-least-twice-of-others) |
 ## Two Pointers
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/dhruksh11/DSA-Journey/tree/master/0016-3sum-closest) |
 | [0344-reverse-string](https://github.com/dhruksh11/DSA-Journey/tree/master/0344-reverse-string) |
 ## String
 |  |
